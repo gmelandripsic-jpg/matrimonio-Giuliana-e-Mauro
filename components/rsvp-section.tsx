@@ -3,8 +3,6 @@ import { SectionHeading } from '@/components/section-heading'
 import { wedding } from '@/lib/wedding'
 
 const GOOGLE_FORM_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLSfp_NfixJiIXs1LoJMwDS2AJxe5BUHqWL7riAk58zsZfJ3e4A/viewform?usp=header'
-const GOOGLE_FORM_EMBED_URL =
   'https://google.com'
 
 export function RsvpSection() {
@@ -17,36 +15,29 @@ export function RsvpSection() {
         </p>
         <p className="mx-auto mt-4 max-w-md text-pretty text-center text-base font-light leading-relaxed text-muted-foreground">
           Per la cena abbiamo scelto un unico menù pensato per tutti, e purtroppo non ci sarà possibile preparare
-          piatti personalizzati. Se però hai un&apos;allergia o un&apos;intolleranza importante, segnalacela qui sotto:
+          piatti personalizzati. Se però hai un&apos;allergia o un&apos;intolleranza importante, segnalacela nel modulo:
           cercheremo insieme una soluzione.
         </p>
 
-        <div className="relative mt-14 border border-accent bg-card px-4 py-8 text-center md:px-8 md:py-10">
-          <p className="mx-auto max-w-md text-base font-light leading-relaxed text-muted-foreground">
-            Compila il modulo qui sotto oppure aprilo in una nuova pagina per confermare la tua partecipazione.
+        <div className="relative mt-14 border border-accent bg-card px-6 py-12 text-center md:px-12 md:py-16">
+          <p className="mx-auto max-w-md font-serif text-2xl text-primary">
+            Conferma la tua partecipazione
+          </p>
+          <p className="mx-auto mt-4 max-w-md text-pretty text-base font-light leading-relaxed text-muted-foreground">
+            Clicca sul pulsante qui sotto per compilare il breve modulo di risposta e segnalarci eventuali allergie o
+            intolleranze.
           </p>
 
           <a
             href={GOOGLE_FORM_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mx-auto mt-6 inline-flex items-center gap-2 bg-primary px-7 py-4 text-sm uppercase tracking-[0.25em] text-primary-foreground transition-opacity hover:opacity-90"
+            className="mx-auto mt-8 inline-flex items-center gap-3 bg-primary px-8 py-4 text-sm uppercase tracking-[0.25em] text-primary-foreground transition-opacity hover:opacity-90"
           >
-            Apri il modulo RSVP
+            Compila il modulo RSVP
             <ExternalLink className="size-4" aria-hidden />
             <span className="sr-only">(si apre in una nuova scheda)</span>
           </a>
-
-          <div className="mt-8 overflow-hidden border border-accent/60 bg-background">
-            <iframe
-              src={GOOGLE_FORM_EMBED_URL}
-              title="Modulo di conferma presenza matrimonio Giuliana e Mauro"
-              className="h-[780px] w-full"
-              loading="lazy"
-            >
-              Caricamento modulo in corso...
-            </iframe>
-          </div>
         </div>
       </div>
     </section>
