@@ -3,7 +3,7 @@ import { SectionHeading } from '@/components/section-heading'
 import { wedding } from '@/lib/wedding'
 
 const GOOGLE_FORM_URL =
-  'https://google.com'
+  'https://forms.gle/HUy9L7x9PMMp6qm66'
 
 export function RsvpSection() {
   return (
