@@ -28,7 +28,7 @@ export const wedding = {
       title: 'Cena con servizio a braccio',
       note: 'Siete liberi di girare tra tavoli e divanetti, accompagnati da musica dal vivo tra una portata e l’altra.',
     },
-    { time: '22.30', approx: true, title: 'Musica dance', note: 'Ci scateniamo in pista!' },
+    { time: '22.30', approx: true, title: 'DJ Set', note: 'Ci scateniamo in pista!' },
   ],
   story: [
     {
