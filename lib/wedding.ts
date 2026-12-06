@@ -10,14 +10,14 @@ export const wedding = {
     address: 'Lungotevere Arnaldo da Brescia, Roma',
     tagline: 'Sul Tevere, a pochi passi da Piazza del Popolo.',
     description:
-      'Uno storico galleggiante sul Tevere, con divani chesterfield in pelle, un grammofono e una terrazza sul fiume.',
+      'Uno storico galleggiante, con un’atmosfera sospesa nel tempo, tra il fascino della Roma d’epoca e una magica terrazza sul fiume.',
   },
   schedule: [
     {
       time: '18.00',
       approx: false,
       title: 'Arrivo degli ospiti',
-      note: 'Sarete accolti da una musica soave, con bollicina di benvenuto e amuse bouche in terrazza. Raccomandiamo la massima puntualità, per non perdervi cose belle.',
+      note: 'Sarete accolti da musica, bollicina di benvenuto e amuse bouche in terrazza. Raccomandiamo la massima puntualità, per non perdervi cose belle.',
     },
     { time: '18.30', approx: true, title: 'Arrivo degli sposi', note: '' },
     { time: '18.45', approx: true, title: 'Cerimonia simbolica', note: 'In terrazza, con vista sul fiume.' },
@@ -37,19 +37,19 @@ export const wedding = {
     },
     {
       title: 'Il momento in cui abbiamo capito',
-      text: 'Un bacio improvviso a Piazza del Popolo, un abbraccio intenso a un Capodanno.',
+      text: 'Un bacio improvviso un’estate a Piazza Navona, un abbraccio intenso a un Capodanno.',
     },
     {
       title: 'E adesso, in tre',
-      text: 'Poi ci siamo sentiti pronti a costruire insieme, e un primo dell’anno è arrivata nostra figlia Sofia. Oggi tutto ritorna: Roma, l’estate, noi tre e una festa con gli amici più cari.',
+      text: 'Poi ci siamo sentiti pronti a costruire insieme, e un primo dell’anno è arrivata nostra figlia Sofia. Oggi tutto ritorna: Il centro di Roma, l’estate, noi tre e una festa con gli amici più cari.',
     },
   ],
   honeymoon: {
-    holder: 'Giuliana Rossi e Mauro Bianchi',
-    iban: 'IT60 X054 2811 1010 0000 0123 456',
-    bank: 'Banca di Roma',
-    causale: 'Viaggio di nozze Giuliana e Mauro',
-    paypalEmail: 'giulianaemauro@email.it',
+    holder: 'Mauro Panetta',
+    iban: 'IT66 F030 6905 1311 0000 0000 939',
+    bank: 'Intesa Sanpaolo',
+    causale: 'Matrimonio Giuliana e Mauro',
+    paypalEmail: 'gmelandri.psic@gmail.com',
   },
 } as const
 
