@@ -42,7 +42,8 @@ export function Hero() {
             className="rise mt-6 max-w-sm text-pretty text-xl font-light leading-relaxed text-foreground"
             style={{ animationDelay: '750ms' }}
           >
-            {wedding.venue.tagline} Sul Tevere, a pochi passi da Piazza del Popolo.
+
+{wedding.venue.tagline}
 <br />
 Divertimenti, sorrisi, musica e una sorpresa tutta per voi.
 
